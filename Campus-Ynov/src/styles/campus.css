@@ -1,0 +1,575 @@
+
+.container-8{
+
+    width:100px ;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    Margin-top: 50px;
+    margin-bottom: 50px;
+    color: rgb(0, 0, 0);
+    margin-left: min(90%, 100%) ;
+}
+
+.container-1{
+
+    background-image: url("/images/Vue-darchitecte-du-futur-campus-dYnov--Mon-3696093.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width:1390px ;
+    height: 600px;
+    font-size: 30px;
+    width: min(600px,100%);
+    margin-top: min(180px,10%) ;
+    margin: min(100px,200%);
+    padding: min(200px,200%);
+    color: black;
+
+
+    
+}
+
+.container-2{
+
+    background-color: rgb(10, 142, 186);
+    text-align: center;
+    font-size: 20px;
+    width: min(600px,100%);
+    margin-top: min(180px,10%) ;
+    margin: min(100px,200%);
+    padding: min(200px,200%);
+    border-radius: 8%;
+    color: BLACK;
+    margin: min(100px,200%);
+}
+
+
+.Titre-2{
+    
+    text-align: center;
+    margin-right: 50px;
+    Padding-top: 50px;
+    padding-bottom: 20px;
+
+    color: rgb(66, 203, 66);
+     padding: min(80px,10%);
+     width: min(600px,100%);
+
+}
+
+
+
+.Paragraphe-2{
+    
+    text-align: center;
+    margin-right: 50px;
+    Padding-top: 20px;
+    padding-bottom: 50px;
+
+    color: black;
+     padding: min(80px,10%);
+     width: min(600px,100%);
+
+}
+
+
+.img-3{
+
+    width: 100%;
+  height: auto;
+  
+
+}
+
+
+#titre-1{ 
+    
+    text-align: left;
+    font-size: 30px;
+    padding-top: 100px;
+    margin-left: 10px;
+    padding-left: 80px;
+    color: BLACK;
+    width: min(600px,100%);
+    margin-top: min(180px,10%) ;
+    margin: min(100px,200%);
+    padding: min(200px,200%);
+    float: inline-end
+
+
+}    
+
+
+
+h6{ 
+    
+    text-align: left;
+    font-size: 30px;
+    padding-top: 100px;
+    margin-left: 10px;
+    padding-left: 30px;
+    color: rgb(66, 203, 66);
+    display: inline-flex;
+
+}    
+
+#Title-5{ 
+    
+  
+    font-size: 20px;
+    padding-left: 80px;
+    padding-right: 200px;
+  margin-top: 100px;
+    margin-bottom: 100px;
+    color: white;
+
+}  
+
+#Info-5{ 
+    
+  
+    font-size: 20px;
+    padding-top: 30px;
+    padding-left: 50px;
+    padding-right: 200px;
+    color: white;
+
+}  
+
+
+
+.Title-1{ 
+    
+    Text-align: Right;
+    font-size: 35px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 80px;
+    margin-left: 300px;
+    margin-left: 80px;
+    max-height: 50px;
+    color: rgb(66, 203, 66);
+
+
+}         
+
+
+
+#Paragraphe-5{ 
+    
+    text-align: center;
+    color: black;
+    margin-left: 200px;
+
+    
+   
+
+}
+
+
+
+#Button-3{ 
+    
+    text-align: center;
+    font-size: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-left: 65px;
+    padding-right: 65px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    margin-left: 350px;
+    margin-right: 20px;
+    color: BLACK;
+    Background-color: rgb(7, 201, 156);
+
+}
+.Title-2{ 
+    
+    text-align: left;
+    font-size: 20px;
+    margin-left: 30px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 80px;
+    color: BLACK;
+
+}      
+
+
+#Paragraphe-3{ 
+    
+    text-align: left;
+    font-size: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 30px;
+    color: BLACK;
+
+}
+.Liste-3{ 
+    
+    text-align: left;
+    font-size: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 80px;
+    color: BLACK;
+
+    
+
+
+
+}
+
+
+.img-3{
+
+    width: 400px;
+    height: 600px;
+    border:black 5PX solid;
+    margin-inline: 50PX;
+    padding: 30PX;
+    margin-right: 49PX;
+    float: left;
+
+
+}
+
+#container-12{
+    flex-direction: column;
+    gap:  90PX;
+    padding: 10PX;
+    float: left;
+     margin-left: 49PX;
+
+}
+
+
+
+
+
+
+
+
+
+.Title-5{ 
+    
+      text-align: left;
+    font-size: 35px;
+    margin-left: 320px;
+    max-height: 50px;
+    color: BLACK;
+
+}      
+
+
+
+
+
+#Title-4{ 
+    
+    text-align: left;
+    font-size: 35px;
+    padding-left: 400px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    color: rgb(66, 203, 66);
+    margin-left: 30px;
+
+    
+
+}    
+
+
+.Paragraphe-5{ 
+    
+    text-align: center;
+    font-size: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-left: 120px;
+    color: BLACK;
+
+}
+
+.Title-7{ 
+    
+    text-align: left;
+    font-size: 35px;
+    margin-left: 90px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: rgb(66, 203, 66);
+
+}   
+
+.Button-3{ 
+    
+    text-align: center;
+    font-size: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-left: 65px;
+    padding-right: 65px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 350px;
+    margin-right: 20px;
+    color: BLACK;
+    Background-color: rgb(7, 201, 156);
+
+}
+
+
+
+
+.Title-4{ 
+    
+    
+    Text-align: Center;
+    font-size: 35px;
+    padding-top: 5px;
+    padding-bottom: 30px;
+    margin-left: 80px;
+    color: BLACK;
+
+    
+
+}    
+
+
+
+.Paragraphe-4{ 
+    
+    text-align: center;
+    font-size: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 65px;
+    padding-right: 65px;
+    margin-left: 20px;
+    margin-right: 20px;
+    color: BLACK;
+
+}
+
+.Button-4{ 
+    
+    text-align: center;
+    font-size: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-left: 65px;
+    padding-right: 65px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    margin-left: 350px;
+    margin-right: 20px;
+    color: BLACK;
+    Background-color: rgb(7, 201, 156);
+
+}
+
+
+.img-5{
+
+   width: 400px;
+    height: 600px;
+    border:black 2PX solid;
+    margin-inline: 50PX;
+    margin-left: 19PX;
+    float: left;
+    
+
+
+
+}
+
+
+.img-6{
+
+    width: 400px;
+    height: 600px;
+    border:black 5PX solid;
+    margin-inline: 50PX;
+    padding: 30PX;
+    margin-right: 10PX;
+    float: right;
+
+
+}
+
+
+
+
+.img-7{
+
+    width: 400px;
+    height: 600px;
+    border:black 5PX solid;
+    margin-inline: 50PX;
+    padding: 30PX;
+    margin-left: 10PX;
+    float: left;
+
+}
+
+.container-4{
+   
+    background-color: black;
+    text-align: center;
+    font-size: 90vb;
+    width: min(600px,100%);
+    height: min(200px,100%);
+    margin-top: min(180px,10%) ;
+    margin: min(150px,100%);
+    padding: min(100px,200%);
+    border-radius: 8%;
+    color: white;
+    margin: min(100px,200%);
+    margin-top: 350px;
+    margin-bottom: 50px;
+    margin-left: min(200px,10%);
+}
+
+
+.container-15{
+
+    flex-direction: column;
+    gap:  90PX;
+    padding: 10PX;
+    float: left;
+    margin-left: 49PX;
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+
+
+
+}
+
+
+#container-16{
+    flex-direction: column;
+    gap:20PX;
+    padding: 10PX;
+    float: right;
+    margin-right: 150px;
+ 
+     margin-top: 50PX;
+        margin-bottom: 50PX;
+
+
+}
+
+
+#container-17{
+    flex-direction: column;
+    gap:20PX;
+    padding: 10PX;
+    float: right;
+    margin-right: 150px;
+ 
+     margin-top: 50PX;
+        margin-bottom: 50PX;
+
+
+}
+
+
+
+.Titre{
+
+    Text-align: left;
+    Font-size: 30px;
+    color: BLACK;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    margin-right: 5px;
+    float: left;
+    display: inline-flex;
+}
+
+.Paragraphe{
+    
+    Text-align: center;
+    Font-size: 20px;
+    color: BLACK;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    
+}
+
+
+.img-10{
+ 
+    width: 100px ;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-bottom: 50px;
+    margin-left: 200px;
+    margin-top: 50px;
+    color: rgb(0, 0, 0);   
+    display: inline-flex;
+    float: left;
+}
+
+
+
+.container-10{
+
+   
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 600px;
+    height: 500px;
+    font-size: 20px;
+    padding-top: 10px;
+    padding-bottom: 90px;
+    margin-top: 50px;
+    margin-Bottom: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin: 20px;
+    padding-left: 50px;
+    Display: inline-grid;
+    row-gap : 90px;
+    justify-content: space-evenly;
+    display: inline-grid;
+    background-color: rgb(64, 62, 62);
+}
+
+
+#Titre{
+
+    font-size: 30px;
+    text-align: left;
+    padding-top: 60px;
+    padding-bottom: 60px ;
+    padding-left: 200px ;
+
+
+}
+
+
+.box-10{
+
+   
+ 
+    width: 200px;
+    height: 350px;
+    margin-left: 120px;
+    padding-left: 80PX;
+    margin-top: 100px;
+    padding-right: 90PX;
+    background-color: rgb(195, 193, 193);
+
+
+   
+
+}
